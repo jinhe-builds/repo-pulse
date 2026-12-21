@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest a maintainer decision Repo Pulse should support better
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: decision
+    attributes:
+      label: Maintainer decision
+      description: What decision would this help a maintainer make?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed report change
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

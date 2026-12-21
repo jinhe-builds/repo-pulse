@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a reproducible problem with Repo Pulse
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: textarea
+    id: command
+    attributes:
+      label: Command you ran
+      description: Do not include a GitHub token.
+      placeholder: PYTHONPATH=src python3 -m repo_pulse OWNER/REPO
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: 3.12
+    validations:
+      required: true
