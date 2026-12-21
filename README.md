@@ -24,7 +24,7 @@ maintainer check-in.
 Python 3.10 or newer is required. There are no runtime dependencies.
 
 ```bash
-git clone https://github.com/OWNER/repo-pulse.git
+git clone https://github.com/jinhe-builds/repo-pulse.git
 cd repo-pulse
 PYTHONPATH=src python3 -m repo_pulse octocat/Hello-World
 ```
